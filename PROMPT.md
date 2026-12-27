@@ -2,6 +2,8 @@
 * Primary logo from Samurai
 * Light inspo, but I'd prefer darker theme and more life
 
+Planning sessionId: 6295174a-218b-410c-b2e7-39ec1274a375
+
 # Abundance Fest Festival Website
 
 Hello! I am working for a festival, called Abundance Fest. I am tasked with making a beautiful festival website. I want it to be, basically, the best festival website ever.
