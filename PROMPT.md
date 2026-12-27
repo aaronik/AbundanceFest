@@ -49,6 +49,8 @@ Get Involved has subpages: Volunteer, Perform, Vend, Teach / Speak
 * Google / Facebook login buttons
 * Observability
 
+## Developer Ergonomics
+
 ## Images
 
 There is an existing site, https://abundancemusicfest.wixsite.com/my-site-1, from which we should pull images. But we should not emulate the design of that site, it is too amateur.
@@ -57,3 +59,5 @@ There is an existing site, https://abundancemusicfest.wixsite.com/my-site-1, fro
 
 * Document tech stack / why we chose these elements of the tech stack
 * Document limitations of tech stack and what the app will show if those limitations are passed
+
+## TODO
