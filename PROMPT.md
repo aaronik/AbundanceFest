@@ -23,10 +23,11 @@ Get Involved has subpages: Volunteer, Perform, Vend, Teach / Speak
 
 ## Actions
 
-* Log in for:
+* Log in roles:
     * Admins (this is site admins)
     * Volunteers
     * Vendors
+* One user can have multiple roles
 
 ## Visuals
 
@@ -37,10 +38,22 @@ Get Involved has subpages: Volunteer, Perform, Vend, Teach / Speak
 * utilize the given abundance fest logo as the primary concept for the design (logo should be supplied, stop and ask if it isn't).
 * subtitle: "Nature, Music, commUNITY, Creator God."
 
-## Backend
+## Backend / Stack
 
-Private gh repo under Aaronik, static cloudflare pages site,
+* Private gh repo under Aaronik
+* Static cloudflare pages site
+* Typescript
+* Vite
+* Robust Test suite
+* Vanilla CSS
+* Google / Facebook login buttons
+* Observability
 
 ## Images
 
 There is an existing site, https://abundancemusicfest.wixsite.com/my-site-1, from which we should pull images. But we should not emulate the design of that site, it is too amateur.
+
+## Docs
+
+* Document tech stack / why we chose these elements of the tech stack
+* Document limitations of tech stack and what the app will show if those limitations are passed
